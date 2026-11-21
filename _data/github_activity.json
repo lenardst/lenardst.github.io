@@ -1,6 +1,6 @@
 {
   "login": "lenardst",
-  "total": 2992,
+  "total": 3021,
   "days": [
     {
       "date": "2025-11-16",
@@ -1844,12 +1844,17 @@
     },
     {
       "date": "2026-11-19",
-      "count": 48,
+      "count": 47,
       "level": 4
     },
     {
       "date": "2026-11-20",
-      "count": 1,
+      "count": 29,
+      "level": 2
+    },
+    {
+      "date": "2026-11-21",
+      "count": 2,
       "level": 1
     }
   ]
