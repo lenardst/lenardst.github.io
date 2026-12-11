@@ -17,7 +17,7 @@ redirect_from:
 I work on designing the firm of the future.
 {: .page__lead}
 
-I'm finishing a PhD in Organizational Behavior at the <a href="https://www.gsb.stanford.edu/" target="_blank" rel="noopener noreferrer">Stanford Graduate School of Business</a>, with a minor in Computer Science. I've built tools and products for research and for users with ML and LLMs at Stanford, Google, and several startups.
+I'm a PhD Candidate in Organizational Behavior at the <a href="https://www.gsb.stanford.edu/" target="_blank" rel="noopener noreferrer">Stanford Graduate School of Business</a>, with a minor in Computer Science. I've built tools and products for research and for users with ML and LLMs at Stanford, Google, and several startups.
 
 My academic work is on the [research]({{ base_path }}/publications/) page.
 
