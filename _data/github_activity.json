@@ -1,42 +1,7 @@
 {
   "login": "lenardst",
-  "total": 3748,
+  "total": 3760,
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1849,12 +1814,17 @@
     },
     {
       "date": "2026-12-11",
-      "count": 73,
+      "count": 69,
       "level": 4
     },
     {
       "date": "2026-12-12",
-      "count": 28,
+      "count": 23,
+      "level": 2
+    },
+    {
+      "date": "2026-12-13",
+      "count": 21,
       "level": 2
     }
   ]
